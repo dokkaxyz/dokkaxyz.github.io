@@ -5,6 +5,9 @@ OWNERDOMAIN=dokkaxyz.github.io
 # Unity LevelPlay / ironSource Ads
 ironsrc.com, 686191, DIRECT
 
+# Google AdMob (this developer's own AdMob account, 2026-10-18)
+google.com, pub-1176843485890670, DIRECT, f08c47fec0942fa0
+
 # ironSource authorized resellers (from the Unity LevelPlay documentation)
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
